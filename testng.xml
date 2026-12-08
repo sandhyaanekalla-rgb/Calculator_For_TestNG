@@ -1,0 +1,24 @@
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="CompletePracticeSuite"
+       parallel="classes"
+       thread-count="2">
+
+    <!-- XML Parameters -->
+    <parameter name="defaultName" value="Test User"/>
+    <parameter name="defaultEmail" value="testuser@example.com"/>
+
+    <test name="AllApplicationTests">
+
+        <classes>
+
+            <class name="com.student.CalculatorTest"/>
+
+            <class name="com.student.UserServiceTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
